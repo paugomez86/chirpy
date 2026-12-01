@@ -47,6 +47,7 @@ CREATE DATABASE gator;
 ### 3. Run database migrations
 
 ```bash
+cd sql/schema
 goose postgres "postgres://user:password@localhost:5432/chirpy?sslmode=disable" up
 ```
 
