@@ -25,6 +25,7 @@ Chirpy is a backend service demonstrating core REST API principles, database per
 
 - [Go](https://go.dev/) (v1.22+)
 - [PostgreSQL](https://www.postgresql.org/)
+- [Goose](https://pressly.github.io/goose/)
 
 ## Getting Started
 
