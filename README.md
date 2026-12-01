@@ -36,7 +36,21 @@ git clone https://github.com/paugomez86/chirpy
 cd chirpy
 ```
 
-### 2. Configure Environment Variables
+### 2. Create a blank database
+
+*You can use the PostgreSQL CLI tool or any other GUI of your preference.*
+
+```psql
+CREATE DATABASE gator;
+```
+
+### 3. Run database migrations
+
+```bash
+goose postgres "postgres://user:password@localhost:5432/chirpy?sslmode=disable" up
+```
+
+### 4. Configure environment variables
 
 Create a `.env` file in the root directory:
 
@@ -48,13 +62,7 @@ POLKA_KEY=your_polka_webhook_key
 PLATFORM=dev
 ```
 
-### 3. Run Database Migrations
-
-```bash
-goose postgres "postgres://user:password@localhost:5432/chirpy?sslmode=disable" up
-```
-
-### 4. Run the Server
+### 5. Run the server
 
 ```bash
 go run .
